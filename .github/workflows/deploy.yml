@@ -28,11 +28,11 @@ jobs:
 
             # 安装依赖
             - name: Install dependencies
-              run: npm install
+              run: npm install --legacy-peer-deps
 
             # 构建项目
             - name: Build project
-              run: npm run build
+              run: npm run build:ghpages
 
             # 部署到 GitHub Pages
             - name: Deploy to GitHub Pages
