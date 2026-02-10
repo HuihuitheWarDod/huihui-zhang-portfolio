@@ -1,8 +1,8 @@
-# 恒谷设计作品集 (Heng Gu Portfolio)
+# 恒谷设计作品集 (Huihui Zhang Portfolio)
 
 一个使用 UmiJS 和 React 构建的现代化个人设计作品集网站。
 
-![Portfolio Preview](https://via.placeholder.com/1200x600?text=Heng+Gu+Portfolio)
+![Portfolio Preview](https://via.placeholder.com/1200x600?text=Huihui +zhang+Portfolio)
 
 ## 🎨 功能特性
 
@@ -94,7 +94,7 @@ npm run preview
 ### 步骤 1: 创建 GitHub 仓库
 
 1. 访问 [GitHub](https://github.com/new)
-2. 创建新仓库，名称为 `heng-gu-portfolio`（或自定义名称）
+2. 创建新仓库，名称为 `Huihui -zhang-portfolio`（或自定义名称）
 3. 选择 "Public" 以便托管网站
 4. 点击 "Create repository"
 
@@ -203,7 +203,7 @@ MIT License - 查看 [LICENSE](LICENSE) 文件了解详情
 
 ## ✨ 作者
 
-**Heng Gu**
+**Huihui Zhang**
 
 -   GitHub: [@yourusername](https://github.com/yourusername)
 -   Email: hello@example.com
@@ -217,4 +217,6 @@ MIT License - 查看 [LICENSE](LICENSE) 文件了解详情
 **更新日期**: 2024 年 2 月
 
 如有任何问题，欢迎联系我！
+
 # sample-reels
+# huihui-zhang-portfolio
