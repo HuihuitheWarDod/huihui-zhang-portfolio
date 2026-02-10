@@ -1,0 +1,25 @@
+{
+	"name": "huihui-zhang-portfolio",
+	"version": "1.0.0",
+	"private": true,
+	"description": "个人设计作品集网站 - UmiJS + React",
+	"scripts": {
+		"build": "umi build",
+		"build:ghpages": "umi build --publicPath=/huihui-zhang-portfolio/",
+		"deploy": "npm run build && npm run build:ghpages",
+		"preview": "umi preview",
+		"setup": "install-app-deps",
+		"start": "umi dev"
+	},
+	"dependencies": {
+		"@umijs/preset-react": "^2.0.0",
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0",
+		"umi": "^4.0.0"
+	},
+	"devDependencies": {
+		"@types/react": "^18.0.0",
+		"@types/react-dom": "^18.0.0",
+		"typescript": "^5.0.0"
+	}
+}

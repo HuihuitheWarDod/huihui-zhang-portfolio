@@ -1,0 +1,232 @@
+.hero {
+  margin-top: 70px;
+  padding: 100px 40px;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(195, 207, 226, 0.3) 100%);
+
+  &.visible {
+    .content {
+      animation: slideInUp 0.8s ease-out forwards;
+    }
+
+    .decoration {
+      animation: fadeIn 1s ease-out 0.2s forwards;
+      opacity: 0;
+    }
+  }
+
+  @keyframes slideInUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .container {
+    max-width: 1200px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .title {
+    font-size: 64px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    color: #333;
+
+    .hello {
+      display: block;
+      font-size: 32px;
+      color: #999;
+      font-weight: 400;
+      margin-bottom: 12px;
+    }
+
+    .name {
+      background: linear-gradient(135deg, #ff6b6b 0%, #ff8787 50%, #ffa5a5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+    }
+  }
+
+  .subtitle {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.8;
+    font-weight: 300;
+  }
+
+  .cta {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    button {
+      padding: 16px 32px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  .primaryBtn {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8787 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  .secondaryBtn {
+    background: transparent;
+    color: #333;
+    border: 2px solid #333;
+
+    &:hover {
+      background: #333;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  .decoration {
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .circle1 {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 107, 107, 0.2), transparent);
+      filter: blur(40px);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .circle2 {
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 70% 70%, rgba(100, 150, 255, 0.1), transparent);
+      filter: blur(40px);
+      animation: float 8s ease-in-out 1s infinite;
+    }
+
+    .blob {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%25" style="stop-color:rgb(255,107,107);stop-opacity:0.1" /><stop offset="100%25" style="stop-color:rgb(100,150,255);stop-opacity:0.1" /></linearGradient></defs><path fill="url(%23grad)" d="M100,20 C110,20 120,30 120,50 C120,70 100,100 100,100 C100,100 80,70 80,50 C80,30 90,20 100,20 Z" /></svg>') no-repeat center;
+      background-size: contain;
+      opacity: 0.5;
+      animation: rotate 20s linear infinite;
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(20px);
+    }
+  }
+
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 20px;
+    min-height: calc(100vh - 70px);
+
+    .container {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .title {
+      font-size: 40px;
+
+      .hello {
+        font-size: 20px;
+      }
+    }
+
+    .subtitle {
+      font-size: 16px;
+    }
+
+    .cta {
+      flex-direction: column;
+
+      button {
+        width: 100%;
+      }
+    }
+
+    .decoration {
+      display: none;
+    }
+  }
+}
