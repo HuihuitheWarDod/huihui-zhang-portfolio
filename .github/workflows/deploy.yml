@@ -47,4 +47,4 @@ jobs:
             - name: Show deployment info
               run: |
                   echo "✅ 部署完成！"
-                  echo "📍 访问地址: https://${{ github.repository_owner }}.github.io/Huihui -zhang-portfolio/"
+                  echo "📍 访问地址: https://${{ github.repository_owner }}.github.io/huihui-zhang-portfolio/"
